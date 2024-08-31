@@ -18,8 +18,6 @@ The goal for this iteration is to enhance the KU Polls application by adding an 
 6. Remove the "Vote Again" link.
 7. Improve the appearance of the voting results page using CSS or tables for better alignment and presentation.
 8. Use `python-decouple` to manage sensitive and environment-specific configuration settings.
-9. Set up a GitHub Action to automatically run tests on each commit or pull request.
-10. Add a test status badge to the `README.md`.
 
 ### Acceptance Criteria
 1. The `end_date` attribute in the `Question` model works correctly, allowing voting only within the specified timeframe.
