@@ -67,9 +67,10 @@ Each iteration starts on Monday and ends on Sunday.
 |           | A UML class diagram of the domain model is added to the project wiki. |
 |     2     | Apply page styling using CSS. |
 |           | Separate sensitive configuration data from source code.|
-|           | Each poll may have an end date that is the final date for submitting a choice. |
+|           | Add an end date to each poll question, specifying when voting closes, and ensure that users cannot vote on closed polls. |
 |           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
-|           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
+|           | Set up GitHub Actions to automatically run unit tests and display the build status using a badge in the README.md file. |
+|           | Ensure that users attempting to access or vote on a closed or future-dated poll are redirected to the index page with a suitable error message. |
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
@@ -89,6 +90,7 @@ Each iteration starts on Monday and ends on Sunday.
 |     2     | Navigation links allow access to any page without using browser "back" button. |
 |           | A visitor can view poll results without voting. |
 |           | Sensitive configuration parameters and secrets can be modified without changing the source code. |
+|           | Users attempting to vote on closed polls or view future-dated polls are redirected to the index page with error messages.|
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
