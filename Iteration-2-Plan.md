@@ -3,7 +3,7 @@
 ### Goal for the Iteration
 The goal for this iteration is to enhance the KU Polls application by adding an end date to polls, improving the user navigation and page layout, and externalizing configuration data for better security. Additionally, the iteration aims to automate the testing process to ensure the reliability and quality of the application.
 
-### Milestone(s)
+### Milestones
 1. A new attribute `end_date` is added to the `Question` model, allowing polls to have an optional ending date for voting.
 2. Navigation between pages is enhanced, with direct links added and a consistent user interface for navigating to poll results and returning to the list of polls.
 3. A GitHub Action is set up to run unit tests on every commit and pull request automatically.
