@@ -1,15 +1,15 @@
 ## Iteration 2 Plan
 
-### Goal for the Iteration
+## Goal for the Iteration
 The goal for this iteration is to enhance the KU Polls application by adding an end date to polls, improving the user navigation and page layout, and externalizing configuration data for better security. Additionally, the iteration aims to automate the testing process to ensure the reliability and quality of the application.
 
-### Milestones
+## Milestones
 1. A new attribute `end_date` is added to the `Question` model, allowing polls to have an optional ending date for voting.
 2. Navigation between pages is enhanced, with direct links added and a consistent user interface for navigating to poll results and returning to the list of polls.
 3. A GitHub Action is set up to run unit tests on every commit and pull request automatically.
 4. Configuration settings like SECRET_KEY, DEBUG, ALLOWED_HOSTS, and TIME_ZONE are externalized using python-decouple.
 
-### Features to Implement
+## Features to Implement
 1. Update the `Question` model to include an `end_date` attribute.
 2. Implement methods (`is_published` and `can_vote`) to determine poll status.
 3. Write unit tests to validate the new functionality.
@@ -19,7 +19,7 @@ The goal for this iteration is to enhance the KU Polls application by adding an 
 7. Improve the appearance of the voting results page using CSS or tables for better alignment and presentation.
 8. Use `python-decouple` to manage sensitive and environment-specific configuration settings.
 
-### Acceptance Criteria
+## Acceptance Criteria
 1. The `end_date` attribute in the `Question` model works correctly, allowing voting only within the specified timeframe.
 2. The `is_published` and `can_vote` methods perform as expected and pass all unit tests.
 3. The voting results page is visually improved, with choices and votes aligned properly.
