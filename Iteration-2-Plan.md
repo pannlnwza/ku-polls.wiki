@@ -1,4 +1,4 @@
-## Iteration 2 Plan
+# Iteration 2 Plan
 
 ## Goal for the Iteration
 The goal for this iteration is to enhance the KU Polls application by adding an end date to polls, improving the user navigation and page layout, and externalizing configuration data for better security. Additionally, the iteration aims to automate the testing process to ensure the reliability and quality of the application.
