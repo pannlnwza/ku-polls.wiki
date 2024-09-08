@@ -74,6 +74,8 @@ Each iteration starts on Monday and ends on Sunday.
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
+|           |  Unauthenticated users attempting to vote are redirected to the login page. |
+|           | Log significant events such as user logins, logouts, vote submissions, failed login attempts, and errors. |
 |     4     | Create data fixtures to initialize users and polls data.|
 |           | Ensure application is runnable on different operating systems. |
 |           | Create and test installation instructions. |
