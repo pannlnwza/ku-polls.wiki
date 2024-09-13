@@ -1,7 +1,7 @@
 # Iteration 4 Plan
 
 ## Goal for the Iteration
-The goal for this iteration is to improve the quality of the app by improving the display of polls, automating testing, and ensuring clear documentation and data management. 
+The goal for this iteration is to improve the quality of the app by improving the display of polls, automating testing, and ensuring clear documentation.
 
 ## Milestones
 1. Enhance the polling system to display all published polls, sorted by date.
