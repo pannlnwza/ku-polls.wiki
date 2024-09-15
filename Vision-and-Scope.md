@@ -86,8 +86,7 @@ Two such products are:
 4. No responses or changes to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
 6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
-8. The application will be portable with a simple installation procedure.
+7. The application will be portable with a simple installation procedure.
 
 ## Optional Features For Staged Release
 
